@@ -1,28 +1,3 @@
-<!-- multilingual-discovery:start -->
-**ARTEX Korean Edition** — Korean-localized ARTEX for authorized security research and detection engineering, with LLM multi-agent workflows, a Go backend, a Next.js interface and PostgreSQL storage.
-
-[English](README.en.md) · [日本語](docs/i18n/README.ja.md) · [한국어](README.md) · [简体中文](README.zh.md)
-
-日本語: ARTEXの韓国語版。許可された環境でのセキュリティ研究と検知を支援する、LLMマルチエージェントのシステムです。
-
-Fork of [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global). See the linked project documentation for upstream authorship, distribution and license terms.
-
-**Start here:** [English setup guide](README.en.md) · [Korean defense and detection guide](docs/defense-ko.md) · [License](LICENSE)
-
-<details>
-<summary>Quick answers</summary>
-
-**Does a Japanese guide mean the interface supports Japanese?**
-
-No. This overview documents the repository; the current README lists Korean, English, Chinese and Spanish output settings.
-
-**Where does this fork come from?**
-
-GitHub identifies jiwoochris/artex-global as the parent. The retained README credits the original Autumn-27/ARTEX project and preserves its AGPL-3.0 notice.
-
-</details>
-<!-- multilingual-discovery:end -->
-
 <div align="center">
 
 # ARTEX 한국어판
